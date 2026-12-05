@@ -4,9 +4,9 @@
   "description": "A Node.js/TypeScript service that accepts PDF or DOCX files, extracts text, and uses AI (OpenRouter) to generate summaries, detect document types, and extract metadata.",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon src/index.ts",
-    "build": "tsc",
-    "start": "node dist/index.js",
+    "dev": "node init && nodemon src/index.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/index.js",
     "test": "jest",
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage"
